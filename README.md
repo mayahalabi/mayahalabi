@@ -1,70 +1,64 @@
-</div>
-<div>
-  <h1>
-    Welcome to my GitHub profile!🔥
-  </h1>
-</div>
+# Hi, I'm Maya Halabi 👋
 
+**Computer Science Graduate | Master's Student | AI & Data Science Enthusiast**
 
-<hr style="border: 1px solid #000; margin: 20px 0;">
+I'm a Computer Science graduate and master's student at the Lebanese American University (LAU), interested in artificial intelligence, machine learning, natural language processing, and data science. I enjoy building practical applications, exploring data, and solving problems through software engineering.
 
-<div>
-  <p>
-    Hey there! I'm a computer scientist, interested in innovation and curious to dive into meaningful projects. 
-    I love solving problems and learning new things while making a real impact.
-  </p>
-</div>
+## Research & Interests
 
-<hr style="border: 1px solid #000; margin: 20px 0;">
+- Large language models and multilingual NLP
+- Logical fallacy detection and classification in Modern Standard and Lebanese Arabic
+- Machine learning, model evaluation, and data analysis
+- Audio processing and dataset preparation
 
-<div>
-  <h1>🛠️ Technology Stack</h1>
+## Featured Projects
 
-  <h2>Programming Languages</h2>
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Objective--C-1572B6?style=for-the-badge&logo=apple&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+| Project | Description | Technologies |
+|---|---|---|
+| Handwritten Digit Recognition | Multiclass MNIST classification using SGD, cross-validation, hyperparameter tuning, and ROC-AUC evaluation. | Python, scikit-learn, NumPy |
+| Audio Segmentation and Dataset Preparation | Timestamp-based audio segmentation, transcript matching, resampling, and metadata generation. | Python, Librosa, SoundFile |
+| BudgetMap | Full-stack personal finance management application with financial analytics, budget tracking, savings goals, and reporting. | React, Node.js, PostgreSQL |
+| [BookWave](https://github.com/mayahalabi/bookwave-library-management-system) | Web-based library management application with catalog search, borrowing, inventory management, and reviews. | Node.js, Express, MySQL, EJS |
+| Accounting Forest Tree | Hierarchical account management with recursive traversal, transaction processing, and financial reports. | C++, Tree Data Structures |
 
-  <h2>Frameworks & Libraries</h2>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaFX-5A2E0B?style=for-the-badge&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nest.js-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/>
+## Technical Skills
 
-  <h2>Databases & Tools</h2>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HeidiSQL-1D5C5C?style=for-the-badge&logo=datagrip&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NetBeans-00556A?style=for-the-badge&logo=apachenetbeanside&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudio&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</div>
+### AI, Machine Learning & Data Analysis
 
-<div>
-  <h1>Contact information</h1>
-  <p>E-mail: mayahalabi.lb@gmail.com</p>
-  <p>LinkedIn: www.linkedin.com/in/itsmayahalabi</p>
-</div>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Librosa](https://img.shields.io/badge/Librosa-555555?style=flat-square)
+![SoundFile](https://img.shields.io/badge/SoundFile-555555?style=flat-square)
+
+Exploratory data analysis · Supervised learning · Classification · Cross-validation · Hyperparameter tuning · Model evaluation · Data visualization
+
+### Software Development
+
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-5A2E0B?style=flat-square)
+
+Object-oriented programming · Data structures and algorithms · REST APIs · Full-stack development
+
+### Databases & Developer Tools
+
+![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+## Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/itsmayahalabi)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mayahalabi.lb@gmail.com)
